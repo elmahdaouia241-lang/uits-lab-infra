@@ -102,6 +102,21 @@ détection d'intrusion Suricata, supervision Zabbix/Grafana, ITSM GLPI, automati
 > Les captures viennent du laboratoire d'origine (réseau VMware NAT 192.168.231.0/24). Les fichiers de ce dépôt suivent le plan
 > d'adressage du rapport (192.168.20.0/24) : adapter les IP si votre VMnet8 est différent.
 
+## Photos du stage chez Union IT Services
+
+Pendant le stage, j'ai aussi travaillé sur du matériel réel : ouverture et inspection de serveurs rack, configuration RAID, installation de VMware ESXi, gestion de machines virtuelles avec Hyper-V et inventaire du parc avec GLPI.
+
+| | |
+|---|---|
+| <img src="docs/img/stage/serveur-rack-ouvert.jpg" width="300" alt="Serveur rack ouvert"> | <img src="docs/img/stage/serveur-carte-mere.jpg" width="300" alt="Carte mère du serveur"> |
+| Serveur rack ouvert (processeurs, mémoire, ventilation) | Carte mère et composants du serveur |
+| <img src="docs/img/stage/poste-de-travail.jpg" width="300" alt="Poste de travail"> | <img src="docs/img/stage/configuration-raid.jpg" width="300" alt="Configuration RAID"> |
+| Poste de travail devant un serveur ouvert | Utilitaire de configuration RAID (volumes logiques) |
+| <img src="docs/img/stage/vmware-esxi.jpg" width="300" alt="VMware ESXi"> | <img src="docs/img/stage/hyper-v-manager.jpg" width="300" alt="Hyper-V Manager"> |
+| Démarrage de VMware ESXi sur le serveur | Hyper-V Manager : machines virtuelles |
+| <img src="docs/img/stage/glpi-inventaire.jpg" width="300" alt="Tableau de bord GLPI"> | |
+| Tableau de bord GLPI (inventaire du parc) | |
+
 ## Auteur et licence
 
 Aicha El Mahdaoui, DUT Génie Informatique. Licence [MIT](LICENSE).

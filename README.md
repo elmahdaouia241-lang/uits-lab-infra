@@ -84,6 +84,21 @@ See [`docs/securite.md`](docs/securite.md) for the threat model, hardening check
 > Screenshots come from the original lab (VMware NAT network 192.168.231.0/24). The files in this repository follow the addressing
 > plan of the project report (192.168.20.0/24): adapt the IPs if your VMnet8 uses another subnet.
 
+## Internship photos (Union IT Services)
+
+During the internship I also worked on real hardware: opening and inspecting rack servers, RAID configuration, installing VMware ESXi, managing virtual machines with Hyper-V and inventorying the IT assets with GLPI.
+
+| | |
+|---|---|
+| <img src="docs/img/stage/serveur-rack-ouvert.jpg" width="300" alt="Open rack server"> | <img src="docs/img/stage/serveur-carte-mere.jpg" width="300" alt="Server motherboard"> |
+| Open rack server (CPUs, memory, cooling) | Server motherboard and components |
+| <img src="docs/img/stage/poste-de-travail.jpg" width="300" alt="Workstation"> | <img src="docs/img/stage/configuration-raid.jpg" width="300" alt="RAID configuration"> |
+| Workstation next to an open server | RAID configuration utility (logical drives) |
+| <img src="docs/img/stage/vmware-esxi.jpg" width="300" alt="VMware ESXi"> | <img src="docs/img/stage/hyper-v-manager.jpg" width="300" alt="Hyper-V Manager"> |
+| VMware ESXi booting on the server | Hyper-V Manager: virtual machines |
+| <img src="docs/img/stage/glpi-inventaire.jpg" width="300" alt="GLPI dashboard"> | |
+| GLPI dashboard (asset inventory) | |
+
 ## Repository layout
 
 ```
